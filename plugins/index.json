@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 2,
+  "plugins": [
+    {
+      "name": "@precinct/dingtalk-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "e380576ae969cce6543030af3660e154b714bf5d1fd13a6308f97651f0fc340d",
+          "size": 9764220,
+          "url": "packages/precinct-dingtalk-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-dingtalk-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "钉钉 CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/feishu-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "445b7721045fd1f2de5a6300dcac7ff6b3e5969ec24db937d99c1bf6381f405a",
+          "size": 9764205,
+          "url": "packages/precinct-feishu-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-feishu-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "飞书 CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/github-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "713e894018ac94d6458488db65ce207c01b7f8504654ccd9413bd287c4569c94",
+          "size": 9764163,
+          "url": "packages/precinct-github-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-github-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "GitHub CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/gitlab-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "ca470c509ee799a8ac492798a39a17e813ccd957b333daa9264404be73c9ca34",
+          "size": 9764165,
+          "url": "packages/precinct-gitlab-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-gitlab-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "GitLab CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/tmeet-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "22c9b52ba305bf1a03343f5a182994058de22951ba54fc8e2d9a3409d9de84c0",
+          "size": 9764161,
+          "url": "packages/precinct-tmeet-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-tmeet-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "腾讯会议 CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/wecom-cli",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "d01f7e529c9822ebc207ab549f3f06d61669347c0b266686593e5c88f6c72828",
+          "size": 9764156,
+          "url": "packages/precinct-wecom-cli-0.1.0.tgz",
+          "sigUrl": "packages/precinct-wecom-cli-0.1.0.tgz.sig",
+          "publishedAt": "2026-11-30T03:22:40Z",
+          "description": "企业微信 CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "signedAt": "2026-11-30T03:22:40Z",
+  "keyId": "bb9bc560f011a603",
+  "signature": "Z0bU4aaaCtlJitvzMcPmd0qcpK/WoBbBv8LppxKOrueCvsLUxxHgGgzSFQWI8ZXlWZ6FvNs8PY+T1GUUNfaTBw=="
+}
