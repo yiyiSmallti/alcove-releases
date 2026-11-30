@@ -25,6 +25,28 @@
               "runtime_launch_hook"
             ]
           }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "2c4b44847ef4cb2021a8be6db76001ec64fef1481276a56fc5d595fcdd492d68",
+          "size": 9764296,
+          "url": "packages/precinct-dingtalk-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-dingtalk-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "查询钉钉消息、日程和审批，读取文档与待办。",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
         }
       ]
     },
@@ -39,6 +61,28 @@
           "sigUrl": "packages/precinct-feishu-cli-0.1.0.tgz.sig",
           "publishedAt": "2026-11-30T03:22:40Z",
           "description": "飞书 CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "c8928abdb04f6953736f862d73575c41075eee81ed718f5f46fbedf1a3e31b0e",
+          "size": 9764258,
+          "url": "packages/precinct-feishu-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-feishu-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "读取飞书文档，查询消息、日程和任务。",
           "engines": {
             "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
           },
@@ -79,6 +123,28 @@
               "runtime_launch_hook"
             ]
           }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "ce804bc952bf40002c7b1c9d1b3984c431310b3be191b8be3c39042926b663f0",
+          "size": 9764254,
+          "url": "packages/precinct-github-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-github-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "管理 GitHub 仓库、议题和拉取请求，查看工作流运行记录。",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
         }
       ]
     },
@@ -93,6 +159,28 @@
           "sigUrl": "packages/precinct-gitlab-cli-0.1.0.tgz.sig",
           "publishedAt": "2026-11-30T03:22:40Z",
           "description": "GitLab CLI · Alcove managed CLI",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "e5255b090da45367c6f8acb8516a02bf057d6a299e636cb083b8ff795758d79b",
+          "size": 9764244,
+          "url": "packages/precinct-gitlab-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-gitlab-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "查看 GitLab 合并请求和流水线，支持 GitLab.com 和自建实例。",
           "engines": {
             "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
           },
@@ -133,6 +221,28 @@
               "runtime_launch_hook"
             ]
           }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "666f75039ea0705eac217e9ada6bed810fc8d0f6ebb3ab11ee4ba05853ef17ee",
+          "size": 9764234,
+          "url": "packages/precinct-tmeet-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-tmeet-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "预约腾讯会议，查看参会记录、录制、转写和会议纪要。",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
         }
       ]
     },
@@ -160,11 +270,33 @@
               "runtime_launch_hook"
             ]
           }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "fc58ebd73b66058bc3083ee473472b6f130d819820a9d219531dc80db7411026",
+          "size": 9764212,
+          "url": "packages/precinct-wecom-cli-0.1.1.tgz",
+          "sigUrl": "packages/precinct-wecom-cli-0.1.1.tgz.sig",
+          "publishedAt": "2026-11-30T04:05:41Z",
+          "description": "查询企业微信通讯录、日程和待办，读取企业文档。",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.0 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook"
+            ]
+          }
         }
       ]
     }
   ],
-  "signedAt": "2026-11-30T03:22:40Z",
+  "signedAt": "2026-11-30T04:05:41Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "Z0bU4aaaCtlJitvzMcPmd0qcpK/WoBbBv8LppxKOrueCvsLUxxHgGgzSFQWI8ZXlWZ6FvNs8PY+T1GUUNfaTBw=="
+  "signature": "/DSGNciKgLb0USHt1IYRcuAPepjJo3/VJC90XwrHyKGYQl2dej6T9Q3FPlM3bTuLGtkHbUuPnJvIYBvY+jCLAA=="
 }
