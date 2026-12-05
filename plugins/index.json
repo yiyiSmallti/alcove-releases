@@ -2,6 +2,77 @@
   "schemaVersion": 2,
   "plugins": [
     {
+      "name": "@precinct/cloister",
+      "versions": [
+        {
+          "version": "0.1.0-alpha.10",
+          "sha256": "7a9d1d5d1839d4c288723749c2e26041d48337197b9bd0b4d1ec1d34599bca89",
+          "size": 15940575,
+          "url": "packages/precinct-cloister-0.1.0-alpha.10.tgz",
+          "sigUrl": "packages/precinct-cloister-0.1.0-alpha.10.tgz.sig",
+          "publishedAt": "2026-12-05T05:25:17Z",
+          "description": "Alcove plugin: organization features via Cloister (join, policy, event stream, org bot turns, org workspaces, sync and leases, cloud tasks)",
+          "engines": {
+            "dsh": "\u003e=0.2.1-rc.5 \u003c0.3.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7 \u003c0.2.0",
+            "requires": [
+              "@precinct/daily@\u003e=0.1.0-alpha.21 \u003c0.2.0"
+            ],
+            "profiles": [
+              "worker",
+              "daily"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook",
+              "provider_endpoint",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "deep_link",
+              "policy_write",
+              "task_source",
+              "workspace_task"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "@precinct/daily",
+      "versions": [
+        {
+          "version": "0.1.0-alpha.28",
+          "sha256": "f20247faf9cfabacf8a0b304d0502fbeb651578b26863c24856127ec9824ddde",
+          "size": 7024078,
+          "url": "packages/precinct-daily-0.1.0-alpha.28.tgz",
+          "sigUrl": "packages/precinct-daily-0.1.0-alpha.28.tgz.sig",
+          "publishedAt": "2026-12-05T05:25:17Z",
+          "description": "Alcove daily bot with standalone daily-tools engine and Index MCP server",
+          "alcove": {
+            "host": "\u003e=0.1.7 \u003c0.2.0",
+            "profiles": [
+              "daily"
+            ],
+            "capabilities": [
+              "settings_page",
+              "inbox",
+              "runtime_launch_hook",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "workspace_task",
+              "personal_context",
+              "personal_history",
+              "task_source"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "@precinct/dingtalk-cli",
       "versions": [
         {
@@ -428,7 +499,7 @@
       ]
     }
   ],
-  "signedAt": "2026-11-30T05:04:25Z",
+  "signedAt": "2026-12-05T05:25:17Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "5cekR9wDxFgWp/kQNdONd2tyH4Ut3WUjimtU4bd7H3YFkKXYzknM8lM6BtOjHTDOA04IeIdOKYUj54A0kMxuBg=="
+  "signature": "nFULQF3SP/uqVLeToFhHwuw/Z6A/tAYpeQZnTZiPl1dw0EqA3BPyZ14lfaGwLQm3ey2SATgXmEGdIGsU80FzBw=="
 }
