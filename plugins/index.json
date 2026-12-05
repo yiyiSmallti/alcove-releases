@@ -407,6 +407,29 @@
       ]
     },
     {
+      "name": "@precinct/quire",
+      "versions": [
+        {
+          "version": "0.3.0",
+          "sha256": "8319ae37c1aa3778df63e94887521b221ee829dbe617c64dc918eda45880e87e",
+          "size": 416719,
+          "url": "packages/precinct-quire-0.3.0.tgz",
+          "sigUrl": "packages/precinct-quire-0.3.0.tgz.sig",
+          "publishedAt": "2026-12-05T16:17:17Z",
+          "description": "Word、Excel 和 PowerPoint 文档引擎、MCP 工具与 Alcove 边车编辑预览",
+          "engines": {
+            "node": "\u003e=20"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7",
+            "profiles": [
+              "personal"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "@precinct/tmeet-cli",
       "versions": [
         {
@@ -549,7 +572,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-05T15:24:22Z",
+  "signedAt": "2026-12-05T16:17:17Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "ZG79jHOpBxWJdyo+nTXV67mkFb5EHOoy3Py+FRmpVabwH8aYFKeqJWQFb4NuHaFvu+yumwiBW4mXN2McMF6EDg=="
+  "signature": "IlSHszmbCk82wNFK/avN8ZMPnnDclq30mNKOMSIAPdlsXr9qswjcDLnnyYBCNa69CgOTwGUkX0uIpzqVZZubAA=="
 }
