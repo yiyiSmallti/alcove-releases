@@ -384,6 +384,29 @@
       ]
     },
     {
+      "name": "@precinct/pstack",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sha256": "823f0a31e8da73a5c70633348d1da9ac219d6e2627f4d503ef3e83b182fd06f3",
+          "size": 77008,
+          "url": "packages/precinct-pstack-0.1.0.tgz",
+          "sigUrl": "packages/precinct-pstack-0.1.0.tgz.sig",
+          "publishedAt": "2026-12-05T15:24:22Z",
+          "description": "将 Lauren Tan 的 pstack 技能与工作手册带入 Alcove 个人工作区的运行时。",
+          "engines": {
+            "node": "\u003e=20"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7",
+            "profiles": [
+              "personal"
+            ]
+          }
+        }
+      ]
+    },
+    {
       "name": "@precinct/tmeet-cli",
       "versions": [
         {
@@ -526,7 +549,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-05T09:24:26Z",
+  "signedAt": "2026-12-05T15:24:22Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "A+Mn+Pu7L00wiHL14s5kTrINokFW1ZrfJGuqpIhBcOxad1ydViaQtAUkVU8cat31UE0QIEn7j9kxOw3colKnBg=="
+  "signature": "ZG79jHOpBxWJdyo+nTXV67mkFb5EHOoy3Py+FRmpVabwH8aYFKeqJWQFb4NuHaFvu+yumwiBW4mXN2McMF6EDg=="
 }
