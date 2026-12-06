@@ -406,6 +406,27 @@
               "personal"
             ]
           }
+        },
+        {
+          "version": "0.1.1",
+          "sha256": "15d013452a879f6f5fccc373431b80d75653798858982a684168cf590bf5c34c",
+          "size": 2807097,
+          "url": "packages/precinct-muniment-0.1.1.tgz",
+          "sigUrl": "packages/precinct-muniment-0.1.1.tgz.sig",
+          "publishedAt": "2026-12-06T07:21:53Z",
+          "description": "投标文件：照招标文件出一本投标文件的审阅稿，表单、待填项和待办清单都在里面",
+          "engines": {
+            "node": "\u003e=22.13.0"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7",
+            "requires": [
+              "@precinct/quire@\u003e=0.3.0"
+            ],
+            "profiles": [
+              "personal"
+            ]
+          }
         }
       ]
     },
@@ -598,7 +619,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-05T17:02:03Z",
+  "signedAt": "2026-12-06T07:21:53Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "0hey48IPFpNVScKcqbbXAq1THWrzHbgHZGl3LUQ12WIAs419nywqeMeoEbsL1Yh95tyoI2nWO5S99Jm3YJ1dAw=="
+  "signature": "d1UgkNs0lmah7njkTQmBJE26QYTTJCHBM+eQHmZpRQnaxg0fqVQ4iMmRXB3w1n1m1vUolhOlcFtlkXI67vLuBA=="
 }
