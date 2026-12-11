@@ -96,6 +96,36 @@
               "mesh"
             ]
           }
+        },
+        {
+          "version": "0.1.0-alpha.13",
+          "sha256": "46c859fb3b6c2c11910093498f4b5de32c9684a4e8563400cb78a2a70f62858c",
+          "size": 16378665,
+          "url": "packages/precinct-cloister-0.1.0-alpha.13.tgz",
+          "sigUrl": "packages/precinct-cloister-0.1.0-alpha.13.tgz.sig",
+          "publishedAt": "2026-12-11T13:19:31Z",
+          "description": "Alcove plugin: organization features via Cloister (join, policy, event stream, org bot turns, org workspaces, sync and leases, cloud tasks)",
+          "alcove": {
+            "host": "\u003e=0.1.58 \u003c0.2.0",
+            "requires": [
+              "@precinct/daily@\u003e=0.1.0-alpha.21 \u003c0.2.0"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook",
+              "provider_endpoint",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "deep_link",
+              "policy_write",
+              "task_source",
+              "workspace_task",
+              "session_export",
+              "code_delivery",
+              "mesh"
+            ]
+          }
         }
       ]
     },
@@ -706,7 +736,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-11T04:39:16Z",
+  "signedAt": "2026-12-11T13:19:31Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "1x/pqBqNQIAfNW4WLekawOw1+HF/IpiBiZlCiXY4wUQNNggYptTyJQKUYWdKZgmj5CiPhXioHm/ZMh/ERv8mAg=="
+  "signature": "9B6huvQOezzv3+uXOLGX7GdN3U/xPfWiPPAeQS5EGArTvxX0Eq0AM76xVqZ9JdRJXnOC41lN0AePvepSLjWqBw=="
 }
