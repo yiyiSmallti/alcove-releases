@@ -1,0 +1,18 @@
+// The signed plugin market as Cloudflare static assets: the Worker
+// "alcove-market" at https://market.precinct.cloud, index at
+// /plugins/index.json. .github/workflows/publish-market-pages.yml stages
+// plugins/ into ./site and deploys it on every push to this branch, next to
+// GitHub Pages (kept for clients that still have the old address).
+// Packages stay under Cloudflare's 25 MiB per-file limit (the largest is
+// about 16 MiB); a bigger one would make the deploy fail.
+{
+	"name": "alcove-market",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./site",
+		"not_found_handling": "none"
+	},
+	"routes": [{ "pattern": "market.precinct.cloud", "custom_domain": true }],
+	"workers_dev": false,
+	"preview_urls": false
+}
