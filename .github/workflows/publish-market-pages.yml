@@ -1,5 +1,14 @@
 name: Deploy Alcove plugin market
 
+# Deploys the signed market to GitHub Pages first (kept for clients that still
+# have the github.io address), then to Cloudflare (the Worker "alcove-market" at
+# https://market.precinct.cloud, see wrangler.jsonc), which Alcove reads.
+#
+# Secrets:
+#   CLOUDFLARE_API_TOKEN   an API token from the "Edit Cloudflare Workers" template,
+#                          limited to the account and the zone precinct.cloud
+#   CLOUDFLARE_ACCOUNT_ID  the account the Worker "alcove-market" is in
+
 on:
   push:
     branches: [plugin-market]
@@ -35,3 +44,34 @@ jobs:
           path: ${{ runner.temp }}/site
       - uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         id: deployment
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+      - name: Publish to Cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          : "${CLOUDFLARE_API_TOKEN:?Missing CLOUDFLARE_API_TOKEN}"
+          : "${CLOUDFLARE_ACCOUNT_ID:?Missing CLOUDFLARE_ACCOUNT_ID}"
+          mkdir site
+          cp -R plugins site/
+          # The index changes with every publish and must be read fresh;
+          # a package's version never changes its bytes.
+          printf '%s\n' \
+            '/plugins/index.json' '  Cache-Control: no-cache' \
+            '/plugins/packages/*' '  Cache-Control: public, max-age=31536000, immutable' > site/_headers
+          npx --yes wrangler@4.171.1 deploy --message "$GITHUB_SHA"
+      - name: Confirm the index is live on Cloudflare
+        run: |
+          index=https://market.precinct.cloud/plugins/index.json
+          for attempt in {1..30}; do
+            if curl --fail --silent --show-error --max-time 10 "$index?run=$GITHUB_RUN_ID-$attempt" -o "$RUNNER_TEMP/live.json" \
+              && cmp -s plugins/index.json "$RUNNER_TEMP/live.json"; then
+              echo "The signed index is live at $index."
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Cloudflare does not serve the index this push deployed." >&2
+          exit 1
