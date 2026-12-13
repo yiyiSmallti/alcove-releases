@@ -56,6 +56,8 @@ jobs:
           : "${CLOUDFLARE_ACCOUNT_ID:?Missing CLOUDFLARE_ACCOUNT_ID}"
           mkdir site
           cp -R plugins site/
+          node .github/market/stage.mjs
+          node .github/market/verify.mjs
           # The index changes with every publish and must be read fresh;
           # a package's version never changes its bytes.
           printf '%s\n' \

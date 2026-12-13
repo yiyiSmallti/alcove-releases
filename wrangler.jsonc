@@ -3,13 +3,14 @@
 // /plugins/index.json. .github/workflows/publish-market-pages.yml stages
 // plugins/ into ./site and deploys it on every push to this branch, next to
 // GitHub Pages (kept for clients that still have the old address).
-// Packages stay under Cloudflare's 25 MiB per-file limit (the largest is
-// about 16 MiB); a bigger one would make the deploy fail.
+// Large packages are streamed from parts. Other URLs use static assets first.
 {
 	"name": "alcove-market",
+	"main": ".github/market/worker.mjs",
 	"compatibility_date": "2026-12-01",
 	"assets": {
 		"directory": "./site",
+		"binding": "ASSETS",
 		"not_found_handling": "none"
 	},
 	"routes": [{ "pattern": "market.precinct.cloud", "custom_domain": true }],
