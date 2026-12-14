@@ -39,6 +39,27 @@
               "personal"
             ]
           }
+        },
+        {
+          "version": "0.2.2",
+          "sha256": "0d83007bd7e49c165ceeda36358517dc6bbf2aea35c051ec49596103be91f7ca",
+          "size": 79070,
+          "url": "packages/precinct-browser-0.2.2.tgz",
+          "sigUrl": "packages/precinct-browser-0.2.2.tgz.sig",
+          "publishedAt": "2026-12-14T03:16:54Z",
+          "description": "通过 Chrome 或 Edge 扩展操作你主动共享的网页，支持浏览、填表和截图。",
+          "dependencies": {
+            "ws": "8.23.2"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page"
+            ]
+          }
         }
       ]
     },
@@ -390,6 +411,21 @@
           "url": "packages/precinct-computer-use-0.2.0.tgz",
           "sigUrl": "packages/precinct-computer-use-0.2.0.tgz.sig",
           "publishedAt": "2026-12-13T17:16:42Z",
+          "description": "通过 Cua Driver 在授权应用内读取控件、截取窗口并执行可验证的后台操作。",
+          "alcove": {
+            "host": "\u003e=0.1.7 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ]
+          }
+        },
+        {
+          "version": "0.2.1",
+          "sha256": "901c0a98fc6e429c7182dfd3c70de996a9f5fac7aefd252dd48cab4ece8f1a87",
+          "size": 100479905,
+          "url": "packages/precinct-computer-use-0.2.1.tgz",
+          "sigUrl": "packages/precinct-computer-use-0.2.1.tgz.sig",
+          "publishedAt": "2026-12-14T03:16:54Z",
           "description": "通过 Cua Driver 在授权应用内读取控件、截取窗口并执行可验证的后台操作。",
           "alcove": {
             "host": "\u003e=0.1.7 \u003c0.2.0",
@@ -1081,7 +1117,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-13T18:34:27Z",
+  "signedAt": "2026-12-14T03:16:54Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "eZPoMpGWSCqPitjMs6zYT/MYKi44pQRSpfbkuNnb6VLS7gKf2bY/+qhhBORctuyDFdrbSSQFb0JxbbYxrRT7DA=="
+  "signature": "LNM8jL8CXcAwIvzHm7T/yABOqfH1dcLxGG7vEX8qViByfLCtZ+r9Qwv5jty97DomvIIMw+SVHKkNWUlOfFADAA=="
 }
