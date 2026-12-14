@@ -81,6 +81,27 @@
               "settings_page"
             ]
           }
+        },
+        {
+          "version": "0.2.4",
+          "sha256": "abcd3db0c2ac13f0ca8b4a00fb9928213c85a5857129cc731dfbcb10a84fb450",
+          "size": 82623,
+          "url": "packages/precinct-browser-0.2.4.tgz",
+          "sigUrl": "packages/precinct-browser-0.2.4.tgz.sig",
+          "publishedAt": "2026-12-14T04:41:11Z",
+          "description": "通过 Chrome 或 Edge 扩展连接整个浏览器，跨窗口操作多个网页，支持浏览、填表和截图。",
+          "dependencies": {
+            "ws": "8.23.2"
+          },
+          "alcove": {
+            "host": "\u003e=0.1.7 \u003c0.2.0",
+            "profiles": [
+              "personal"
+            ],
+            "capabilities": [
+              "settings_page"
+            ]
+          }
         }
       ]
     },
@@ -1168,7 +1189,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-14T04:12:52Z",
+  "signedAt": "2026-12-14T04:41:11Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "WY0wI5JmGp5GxcL+QLTZRJTsKVyHWQnxB9W7N6nomB7CYm2ZF3C61Qk4MdxqpIdyAmN92EBs4ipyupSiYp4pDA=="
+  "signature": "zmQykZldBcisosW6rzCUsUkQ8Yf55JBsUPFHdecU+AH3ds4qTzAzzUrqloMndlEY9xEkvwFfVFxdge5zHdMNAQ=="
 }
