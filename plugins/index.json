@@ -1572,6 +1572,34 @@
               "bots"
             ]
           }
+        },
+        {
+          "version": "0.1.0-alpha.57",
+          "sha256": "58a5da00ce585b9ea3602a18300468c3329f5259b277476e852bb285b51ae69a",
+          "size": 18032164,
+          "url": "packages/precinct-daily-0.1.0-alpha.57.tgz",
+          "sigUrl": "packages/precinct-daily-0.1.0-alpha.57.tgz.sig",
+          "publishedAt": "2026-12-19T18:49:19Z",
+          "description": "Alcove daily bot with standalone daily-tools engine and Index MCP server",
+          "alcove": {
+            "host": "\u003e=0.1.16 \u003c0.2.0",
+            "profiles": [
+              "daily"
+            ],
+            "capabilities": [
+              "settings_page",
+              "inbox",
+              "runtime_launch_hook",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "workspace_task",
+              "personal_context",
+              "personal_history",
+              "task_source",
+              "bots"
+            ]
+          }
         }
       ]
     },
@@ -2227,7 +2255,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-19T18:18:30Z",
+  "signedAt": "2026-12-19T18:49:19Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "u+rWMJyvPHn7hxCBzzgoZnd8nzISvHU1JEde6oSvEs3Lp1SbpPXv+UdkwKZobh5HU9PpFQi8MJ/hUxi69D+4Ag=="
+  "signature": "OzkoVLgYz49+EGMM58Lm620UkdVnvp8394ZGStL2MCW7rSGFM96n8Cb4rtgKX0JiZYF9BODt1ynYZ+VHTv5aAA=="
 }
