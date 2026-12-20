@@ -722,6 +722,36 @@
               "mesh"
             ]
           }
+        },
+        {
+          "version": "0.1.0-alpha.29",
+          "sha256": "ebf558bc18479bcba4c28583babfa584c3dc933be77527d24b80db3cc23a24c3",
+          "size": 16760230,
+          "url": "packages/precinct-cloister-0.1.0-alpha.29.tgz",
+          "sigUrl": "packages/precinct-cloister-0.1.0-alpha.29.tgz.sig",
+          "publishedAt": "2026-12-20T14:42:27Z",
+          "description": "Alcove plugin: organization features via Cloister (join, policy, event stream, org bot turns, org workspaces, sync and leases, cloud tasks)",
+          "alcove": {
+            "host": "\u003e=0.1.58 \u003c0.2.0",
+            "requires": [
+              "@precinct/daily@\u003e=0.1.0-alpha.21 \u003c0.2.0"
+            ],
+            "capabilities": [
+              "settings_page",
+              "runtime_launch_hook",
+              "provider_endpoint",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "deep_link",
+              "policy_write",
+              "task_source",
+              "workspace_task",
+              "session_export",
+              "code_delivery",
+              "mesh"
+            ]
+          }
         }
       ]
     },
@@ -1656,6 +1686,34 @@
               "bots"
             ]
           }
+        },
+        {
+          "version": "0.1.0-alpha.60",
+          "sha256": "d3aba898435e102ad22b2a9e533518baa406db455841eedd242bde45d2279b83",
+          "size": 18063525,
+          "url": "packages/precinct-daily-0.1.0-alpha.60.tgz",
+          "sigUrl": "packages/precinct-daily-0.1.0-alpha.60.tgz.sig",
+          "publishedAt": "2026-12-20T14:42:27Z",
+          "description": "Alcove daily bot with standalone daily-tools engine and Index MCP server",
+          "alcove": {
+            "host": "\u003e=0.1.16 \u003c0.2.0",
+            "profiles": [
+              "daily"
+            ],
+            "capabilities": [
+              "settings_page",
+              "inbox",
+              "runtime_launch_hook",
+              "background",
+              "workspace_hook",
+              "workspace_session",
+              "workspace_task",
+              "personal_context",
+              "personal_history",
+              "task_source",
+              "bots"
+            ]
+          }
         }
       ]
     },
@@ -2311,7 +2369,7 @@
       ]
     }
   ],
-  "signedAt": "2026-12-20T10:50:23Z",
+  "signedAt": "2026-12-20T14:42:27Z",
   "keyId": "bb9bc560f011a603",
-  "signature": "UggeFgD48yTRDATaz1pt+njUC1U/5822dtYYg2frer+IWG71Tk8O5L43C22S3AycBl9UrgXnO0xXuWQ+69KaBw=="
+  "signature": "ilouufxggyXtvyYvL6kxLPUfIuhed6qLylYlX67RDh7FIdUl1YUuPiLETekv9U4KZxwnVBLXhpUeggRRuxQEDw=="
 }
